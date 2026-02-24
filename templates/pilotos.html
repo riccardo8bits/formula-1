@@ -1,0 +1,19 @@
+{% extends 'pagina_inicial.html' %}
+
+{% block content %}
+
+<h2>Lista de pilotos:</h2>
+
+{% for piloto in pilotos %}
+
+<div class="dados_pilotos">
+    <p><b>Nome: </b> {{ piloto.nome }}</p>
+    <p><b>Número: </b> {{ piloto.numero }}</p>
+    <p><b>Equipe: </b> {{ piloto.equipe }}</p>
+    <p><b>País: </b> {{ piloto.pais }}</p>
+    <p><b>Pontos: </b> {{ piloto.pontos }}</p>
+</div>
+
+{% endfor %}
+
+{% endblock content %}

@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    padding: 0;
+    background-color: #15151e;
+}
+
+
+
+
+.roda-pe {
+    padding: 10px 40px;
+
+}
+
+
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 40px; /* espaço entre itens */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    justify-content: space-between;
+}
+
+
+
+
+.logo_f1 {
+
+    height: 30px;
+    width: 100px;
+    
+}
+.logo_fia {
+    
+    height: 30px;
+    width: 100px;
+
+}
+
+
+
+a {
+    color: #ffffff;
+}
+
+
+.dados_pilotos {
+
+    
+    align-items: center;
+    background-color: white;
+}
+
+h2 {
+
+    color: white;
+}
